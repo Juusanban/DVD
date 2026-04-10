@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DVD</title>
+  <style>
+    html, body { margin: 0; overflow: hidden; background: black; }
+
+
+     #dvd{
+      position: absolute;
+      width: 140px;
+      height: 70px;
+      background: blue;
+      border: 2px solid darkblue;
+      border-radius: 8px;
+      box-sizing: border-box;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-family: Arial, sans-serif;
+      font-weight: 800;
+      font-size: 32px;
+      letter-spacing: 2px;
+      color: white;
+      user-select: none;
+    }
+
+    #controls{
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 10;
+
+      display: flex;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="dvd">DVD</div>
+
+<div id="controls">
+  <button id="start">Start</button>
+  <button id="stop">Stop</button>
+  <button id="reset">Reset</button>
+</div>
+
+<script src="dvd.js"></script>
+</body>
+</html>
